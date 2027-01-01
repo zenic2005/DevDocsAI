@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langchain-text-splitters
+langchain-chroma
+beautifulsoup
+requests
+pypdf
+pydantic
+streamlit 
+faiss-cpu
+chromadb
+
+pytest
+pytest-cov

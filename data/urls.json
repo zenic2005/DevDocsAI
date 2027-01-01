@@ -1,0 +1,52 @@
+[
+    {
+        "library": "FastAPI",
+        "title": "First Steps",
+        "url": "https://fastapi.tiangolo.com/tutorial/first-steps/"
+    },
+    {
+        "library": "FastAPI",
+        "title": "Path Parameters",
+        "url": "https://fastapi.tiangolo.com/tutorial/path-params/"
+    },
+    {
+        "library": "FastAPI",
+        "title": "Query Parameters",
+        "url": "https://fastapi.tiangolo.com/tutorial/query-params/"
+    },
+    {
+        "library": "FastAPI",
+        "title": "Request Body",
+        "url": "https://fastapi.tiangolo.com/tutorial/body/"
+    },
+    {
+        "library": "FastAPI",
+        "title": "Response Model",
+        "url": "https://fastapi.tiangolo.com/tutorial/response-model/"
+    },
+    {
+        "library": "FastAPI",
+        "title": "Handling Errors",
+        "url": "https://fastapi.tiangolo.com/tutorial/handling-errors/"
+    },
+    {
+        "library": "FastAPI",
+        "title": "Dependencies",
+        "url": "https://fastapi.tiangolo.com/tutorial/dependencies/"
+    },
+    {
+        "library": "FastAPI",
+        "title": "Security",
+        "url": "https://fastapi.tiangolo.com/tutorial/security/"
+    },
+    {
+        "library": "FastAPI",
+        "title": "Middleware",
+        "url": "https://fastapi.tiangolo.com/tutorial/middleware/"
+    },
+    {
+        "library": "FastAPI",
+        "title": "CORS",
+        "url": "https://fastapi.tiangolo.com/tutorial/cors/"
+    }
+]

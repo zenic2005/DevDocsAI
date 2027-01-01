@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Vector databases
+vector_store/
+chroma_db/
+faiss_index/
+
+# Downloaded documentation cache
+data/documents/
+
+# Private data
+data/private/
+
+# Model files
+models/
+*.gguf
+*.safetensors
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+temp/
+tmp/
+
+# Operating system
+.DS_Store
+Thumbs.db

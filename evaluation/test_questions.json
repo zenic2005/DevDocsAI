@@ -1,0 +1,42 @@
+[
+    {
+        "question": "How do I create a GET endpoint?",
+        "library": "FastAPI",
+        "expected_source": "first-steps"
+    },
+    {
+        "question": "What are path parameters?",
+        "library": "FastAPI",
+        "expected_source": "path-params"
+    },
+    {
+        "question": "How do I define query parameters?",
+        "library": "FastAPI",
+        "expected_source": "query-params"
+    },
+    {
+        "question": "How do I validate a request body?",
+        "library": "FastAPI",
+        "expected_source": "body"
+    },
+    {
+        "question": "How do I return a 404 error?",
+        "library": "FastAPI",
+        "expected_source": "handling-errors"
+    },
+    {
+        "question": "What is dependency injection?",
+        "library": "FastAPI",
+        "expected_source": "dependencies"
+    },
+    {
+        "question": "How do I configure CORS?",
+        "library": "FastAPI",
+        "expected_source": "cors"
+    },
+    {
+        "question": "What is middleware?",
+        "library": "FastAPI",
+        "expected_source": "middleware"
+    }
+]
